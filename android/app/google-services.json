@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "153670034646",
+    "project_id": "missed-scholarship-sih",
+    "storage_bucket": "missed-scholarship-sih.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:153670034646:android:3d1e2251be13b4fe2a5577",
+        "android_client_info": {
+          "package_name": "com.example.scholar_setu"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "153670034646-6i4v9on4181ks3dmdj2h2u50bqa324qs.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.scholar_setu",
+            "certificate_hash": "cb3b4632ac06beab249e84846c76f7cabf46d744"
+          }
+        },
+        {
+          "client_id": "153670034646-8qi696id15qrse41qndg7jose70lbort.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCWUASGLKEf1enwXw2NLPv-Gt5xyNuHe6Y"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "153670034646-8qi696id15qrse41qndg7jose70lbort.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

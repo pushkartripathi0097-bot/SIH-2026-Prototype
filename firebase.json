@@ -1,0 +1,28 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "missed-scholarship-sih",
+          "appId": "1:153670034646:android:3d1e2251be13b4fe2a5577",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "missed-scholarship-sih",
+          "configurations": {
+            "android": "1:153670034646:android:3d1e2251be13b4fe2a5577",
+            "web": "1:153670034646:web:0a26ce7611d275232a5577"
+          }
+        }
+      }
+    }
+  },
+  "firestore": {
+    "rules": "firestore.rules"
+  },
+  "storage": {
+    "rules": "storage.rules"
+  }
+}
